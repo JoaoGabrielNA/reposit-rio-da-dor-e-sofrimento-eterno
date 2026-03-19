@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cmueygghhr5g7"]
+
+[node name="Player" type="Node2D" unique_id=672050403]
+position = Vector2(0, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2112317380]
+position = Vector2(3, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1849906863]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1164971851]
